@@ -93,8 +93,9 @@ The **AI Companion** is a conversational agent that lives on the portfolio site,
 - Adaptive Learning: Let the AI learn from user feedback.
 - UI/UX Tweaks: Custom theming, transcript downloads, feedback buttons.
 
-##### Thanks for exploring my portfolio and AI Companion! Feel free to reach out with feedback or questions. ???# Sachin-Portfolio-Mern਍ഀ
-# Sachin-Portfolio-Mern਍ഀ
-# Sachin-Portfolio-Mern਍ഀ
-# Sachin-Portfolio-Mern਍ഀ
-਍
+##### Thanks for exploring my portfolio and AI Companion! Feel free to reach out with feedback or questions. ???
+
+# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
