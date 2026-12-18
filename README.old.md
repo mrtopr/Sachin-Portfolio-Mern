@@ -1,1 +1,100 @@
-‣慓档湩猧倠牯晴汯潩圠扥楳整⬠䄠⁉潃灭湡潩൮ഊ㰊⁰污杩㵮挢湥整≲ാ 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥潎敤樮⵳慆瑳晩⵹牢杩瑨牧敥㽮潬潧渽摯⹥獪氦杯䍯汯牯眽楨整•污㵴丢摯⹥獪䘯獡楴祦•㸯਍†椼杭猠捲∽瑨灴㩳⼯浩⹧桳敩摬⹳潩戯摡敧刯慥瑣䠭潯獫㈥┰㘲㈥䘰慲敭╲〲潍楴湯㘭䐱䙁㽂潬潧爽慥瑣氦杯䍯汯牯眽楨整•污㵴刢慥瑣•㸯਍†椼杭猠捲∽瑨灴㩳⼯浩⹧桳敩摬⹳潩戯摡敧䴯湯潧䉄䄭汴獡猭捵散獳氿杯㵯潭杮摯♢潬潧潃潬㵲桷瑩≥愠瑬∽潍杮䑯⁂瑁慬≳⼠ാ 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥灏湥䥁䜭呐ⴭⴴ汢敵楶汯瑥氿杯㵯灯湥楡氦杯䍯汯牯眽楨整•污㵴伢数䅮⁉假ⵔ∴⼠ാ㰊瀯ാഊ⌊‣鿰肚䄠潢瑵琠敨倠潲敪瑣਍਍桔獩爠灥獯瑩牯⁹潣瑮楡獮琠敨猠畯捲⁥潣敤映牯洠⁹数獲湯污瀠牯晴汯潩眠扥楳整‬畢汩⁴楷桴琠敨⨠䴪剅⁎瑳捡⩫Ⱚ渠睯攠桮湡散⁤楷桴愠挠獵潴⁭⨪䥁䌠浯慰楮湯⨪挠慨扴瑯‮桔⁥楳整猠潨捷獡獥洠⁹牰橯捥獴‬硥数楲湥散ⱳ椠癮汯敶敭瑮ⱳ愠摮栠湯牯⁳湩愠搠湹浡捩愠摮椠瑮牥捡楴敶眠祡‮楗桴琠敨渠睥䄠⁉敦瑡牵ⱥ瘠獩瑩牯⁳慣⁮潮⁴湯祬爠慥⁤扡畯⁴祭眠牯⁫畢⁴污潳⨠愪歳焠敵瑳潩獮愠摮朠瑥愠獮敷獲⨪椠⁮敲污琭浩⹥吠敨朠慯⁬慷⁳潴瀠獵⁨桴⁥潢湵慤楲獥漠⁦⁡牴摡瑩潩慮⁬潰瑲潦楬⁯祢椠瑮来慲楴杮挠湯敶獲瑡潩慮⁬䥁‬慭楫杮琠敨甠敳⁲硥数楲湥散攠杮条湩⁧湡⁤湩潦浲瑡癩⹥਍਍牏杩湩污祬‬桴⁥潰瑲潦楬⁯慷⁳⁡汣獡楳⁣䕍乒愠灰楬慣楴湯›潍杮䑯⁂潦⁲慤慴‬硅牰獥⽳潎敤樮⁳潦⁲桴⁥慢正湥⁤偁ⱉ愠摮删慥瑣映牯琠敨映潲瑮湥⁤䥕‮湉琠楨⁳硥整摮摥瘠牥楳湯‬桴⁥慢正湥⁤牡档瑩捥畴敲栠獡戠敥⁮灵牧摡摥愠摮攠灸湡敤⁤潴猠灵潰瑲䄠⁉慣慰楢楬楴獥⠠獵湩⁧慆瑳晩⁹潦⁲数晲牯慭据ⱥ愠摤瑩潩慮⁬潲瑵獥‬湡⁤湡䄠⁉敳癲捩⁥慬敹⥲‬湡⁤桴⁥牦湯整摮椠据畬敤⁳⁡档瑡潢⁴湩整晲捡⁥潣灭敬整眠瑩⁨潶捩⁥湩異⁴湡⁤湩整慲瑣癩⁥湡浩瑡潩獮‮桔⁥牰橯捥⁴敲汦捥獴洠⁹慰獳潩⁮潦⁲畦汬猭慴正搠癥汥灯敭瑮愠摮愠瑲晩捩慩⁬湩整汬杩湥散‬敤潭獮牴瑡湩⁧潨⁷桴⁥睴⁯慣⁮敢挠浯楢敮⁤潴挠敲瑡⁥潳敭桴湩⁧牴汵⁹湵煩敵മഊ⌊‣鿰ꂧ䄠⁉湉整牧瑡潩൮ഊ吊敨⨠䄪⁉潃灭湡潩⩮‪獩愠挠湯敶獲瑡潩慮⁬条湥⁴桴瑡氠癩獥漠⁮桴⁥潰瑲潦楬⁯楳整‬慣慰汢⁥景愠獮敷楲杮焠敵瑳潩獮愠潢瑵洠⁹慢正牧畯摮愠⁳晩礠畯胢犙⁥档瑡楴杮眠瑩⁨敭‮效敲胢玙栠睯椠⁴潷歲⁳湵敤⁲桴⁥潨摯ഺഊⴊ⨠䬪潮汷摥敧䈠獡⁥杁牧来瑡潩㩮⨪传⁮桴⁥慢正湥Ɽ搠瑡⁡牦浯洠汵楴汰⁥潳牵散⁳洨⁹潰瑲潦楬⁯潣瑮湥⁴湩䴠湯潧䉄‬祭爠獥浵ⱥ愠摮洠⁹楇䡴扵爠灥獯瑩牯敩⥳椠⁳条牧来瑡摥愠摮欠灥⁴灵琭ⵯ慤整‮桔獩映牯獭愠爠捩⁨湫睯敬杤⁥慢敳愠潢瑵洠⁹牰橯捥獴‬潷歲攠灸牥敩据ⱥ攠畤慣楴湯‬歳汩獬‬湡⁤潭敲മⴊ⨠匪浥湡楴⁣敖瑣牯匠慥捲㩨⨪吠敨琠硥⁴牦浯琠敨敳猠畯捲獥椠⁳牰ⵥ牰捯獥敳⁤湩潴猠浥湡楴⁣浥敢摤湩獧⠠獵湩⁧灏湥䥁胢玙攠扭摥楤杮䄠䥐⸩吠敨敳攠扭摥楤杮⁳牡⁥瑳牯摥愠摮椠摮硥摥⠠敬敶慲楧杮䴠湯潧䉄䄠汴獡匠慥捲馀⁳乫⁎慣慰楢楬楴獥⸩圠敨⁮⁡獵牥愠歳⁳⁡畱獥楴湯‬桴⁥祳瑳浥挠湯敶瑲⁳桴⁥畱牥⁹湩潴愠⁮浥敢摤湩⁧湡⁤数晲牯獭愠⨠瘪捥潴⁲楳業慬楲祴猠慥捲⩨‪潴映湩⁤敲敬慶瑮瀠敩散⁳景椠普牯慭楴湯愠牣獯⁳桴⁥湫睯敬杤⁥慢敳മⴊ⨠䜪呐㐭䄠獮敷⁲敇敮慲楴湯⨺‪敒敬慶瑮挠湯整瑸椠⁳桴湥映摥椠瑮⁯湡传数䅮⁉假ⵔ‴潭敤⁬瘨慩䄠䥐 桷捩⁨敧敮慲整⁳⁡敲灳湯敳椠⁮敲污琭浩⹥吠敨䄠⁉慨⁳敢湥瀠潲灭⵴湥楧敮牥摥眠瑩⁨⁡畣瑳浯瀠牥潳慮钀椠⁴猢数歡≳椠⁮楦獲⁴数獲湯愠⁳慓档湩‬楷桴愠映楲湥汤⁹湡⁤湫睯敬杤慥汢⁥潴敮‮瑉甠敳⁳桴⁥敲牴敩敶⁤潣瑮硥⁴潴朠潲湵⁤瑩⁳湡睳牥ⱳ攠獮牵湩⁧敲灳湯敳⁳牡⁥慦瑣慵⁬湡⁤灳捥晩捩琠⁯祭瀠牯晴汯潩മⴊ⨠䌪湯敶獲瑡潩⁮敍潭祲⨺‪桔⁥䥁䌠浯慰楮湯洠楡瑮楡獮挠湯整瑸漠敶⁲畭瑬灩敬椠瑮牥捡楴湯⹳䤠⁴獵獥愠爠汯楬杮洠浥牯⁹景琠敨挠湯敶獲瑡潩⁮猨浵慭楲楺杮瀠獡⁴♑⁁硥档湡敧⥳猠⁯桴瑡映汯潬⵷灵焠敵瑳潩獮愠敲愠獮敷敲⁤楷桴愠慷敲敮獳漠⁦桷瑡胢玙愠牬慥祤戠敥⁮楤捳獵敳⹤吠楨⁳慭敫⁳桴⁥档瑡映敥⁬潣敨敲瑮愠摮挠湯楴畮畯⹳਍‭⨪潖捩⁥湡⁤湉整慲瑣潩㩮⨪吠敨映潲瑮湥⁤湩整牧瑡獥圠扥匠数捥⁨偁⁉潦⁲灳敥档琭ⵯ整瑸‬污潬楷杮甠敳獲琠⁯⨪慴歬⨪琠⁯桴⁥䥁甠楳杮琠敨物洠捩潲桰湯⹥䄠瑦牥琠敨䄠⁉湡睳牥ⱳ琠敨椠瑮牥慦散洠祡愠獬⁯畳杧獥⁴⁡敦⁷潦汬睯甭⁰畱獥楴湯⁳潴渠摵敧琠敨挠湯敶獲瑡潩Ɱ甠楳杮愠潮桴牥䜠呐瀭睯牥摥栠汥数⁲敢楨摮琠敨猠散敮⹳਍਍⌣ꢜ䘠慥畴敲൳ഊ⨊倪牯晴汯潩圠扥楳整䘠慥畴敲㩳⨪਍਍‭⨪潃灭敲敨獮癩⁥敓瑣潩獮⨺‪桓睯慣敳⁳牐橯捥獴‬潗歲䔠灸牥敩据獥‬湉潶癬浥湥獴‬潈潮獲‬歓汩獬‬湡⁤潭敲椠⁮⁡瑳畲瑣牵摥映牯慭⹴਍‭⨪祄慮業⁣潃瑮湥⁴慍慮敧敭瑮⨺‪汁⁬潰瑲潦楬⁯慤慴椠⁳瑳牯摥椠⁮潍杮䑯⁂湡⁤敲牴敩敶⁤楶⁡䕒呓畦⁬偁獉മⴊ⨠刪獥潰獮癩⁥䥕⨺‪畂汩⁴楷桴删慥瑣琠⁯湥畳敲愠猠慥汭獥⁳獵牥攠灸牥敩据⁥湯戠瑯⁨敤歳潴⁰湡⁤潭楢敬മⴊ⨠匪潭瑯⁨湁浩瑡潩獮⨺‪牆浡牥䴠瑯潩⁮湡⁤敒捡⁴灓楲杮映牯瀠汯獩敨⁤牴湡楳楴湯⹳਍਍⨪䥁䌠浯慰楮湯䘠慥畴敲㩳⨪਍਍‭⨪潃癮牥慳楴湯污儠䄦⨺‪獁⁫扡畯⁴祭戠捡杫潲湵Ɽ瀠潲敪瑣ⱳ漠⁲歳汩獬椠⁮慮畴慲⁬慬杮慵敧മⴊ⨠䌪湯整瑸䄭慷敲䐠慩潬㩧⨪䴠楡瑮楡獮挠湯敶獲瑡潩⁮潣瑮硥⁴捡潲獳洠汵楴汰⁥畴湲⹳਍‭⨪潖捩⁥湉異⁴畓灰牯㩴⨪匠数歡礠畯⁲畱獥楴湯⁳獵湩⁧桴⁥業牣灯潨敮椠潣⹮਍‭⨪畓杧獥整⁤畑獥楴湯㩳⨪䄠⁉景敦獲映汯潬⵷灵瀠潲灭獴琠⁯畧摩⁥桴⁥档瑡മⴊ⨠刪慥⵬楴敭䘠敥扤捡㩫⨪匠潨獷猠慴畴⁳敭獳条獥⠠胢䞜瑡敨楲杮挠湯整瑸胢鶀‬胢䞜湥牥瑡湩⁧湡睳牥胢鶀 湡⁤⁡祴数牷瑩牥爠癥慥⁬晥敦瑣മഊ⌊‣鿰ꂛ吠捥⁨瑓捡൫ഊ⨊䘪潲瑮湥㩤⨪†਍‭敒捡⁴楷桴䠠潯獫☠䘠慲敭⁲潍楴湯†਍‭敗⁢灓敥档䄠䥐映牯瘠楯散椠灮瑵†਍‭敲捡⵴慭歲潤湷☠爠浥牡⵫晧⁭潦⁲敲摮牥湩⁧䥁爠獥潰獮獥†਍਍⨪慂正湥㩤⨪†਍‭潎敤樮⁳…慆瑳晩⁹潦⁲楨桧瀭牥潦浲湡散䄠䥐⁳ഠⴊ䴠湯潧䉄䄠汴獡⠠楷桴䄠汴獡匠慥捲⁨潦⁲敶瑣牯猠浩汩牡瑩⥹†਍‭灏湥䥁䜠呐㐭☠䔠扭摥楤杮⁳偁⁉ഠⴊ瀠晤瀭牡敳映牯爠獥浵⁥硥牴捡楴湯†਍‭潮敤昭瑥档映牯䜠瑩畈⁢偁⁉湩整牧瑡潩⁮ഠഊ⨊䐪灥潬浹湥㩴⨪†਍‭敒摮牥挮浯映牯映潲瑮湥⁤…慢正湥⁤ഠⴊ䴠湯潧䉄䄠汴獡映牯搠瑡扡獡⁥ഠⴊ䔠癮物湯敭瑮瘠牡慩汢獥映牯挠湯楦畧慲楴湯⠠⹠湥恶椠⁮⽠慢正湥恤ഩഊ⌊‣鿰ꚓ䤠獮慴汬瑡潩⁮湡⁤敓畴൰ㄊ‮汃湯⁥桴⁥敲潰楳潴祲ഺ †楧⁴汣湯⁥瑨灴㩳⼯楧桴扵挮浯礯畯⵲獵牥慮敭匯捡楨⵮潐瑲潦楬ⵯ䕍乒朮瑩਍†挠⁤慓档湩倭牯晴汯潩䴭剅ൎ㈊‮敓⁴灵攠癮物湯敭瑮瘠牡慩汢獥ഺ †䤠⁮桴⁥慢正湥⁤潦摬牥‬牣慥整愠⸠湥⁶楦敬愠摮愠摤ഺ †††倠剏㵔〵〰†਍††††位䝎彏剕㵉㰢潹牵䴠湯潧䉄挠湯敮瑣潩⁮瑳楲杮∾†਍††††偏久䥁䅟䥐䭟奅∽礼畯⁲灏湥䥁䄠䥐欠祥∾†਍††††䥇䡔䉕呟䭏久∽礼畯⁲楇䡴扵倠呁⠠灯楴湯污㸩•ഠ㌊‮湉瑳污⁬敤数摮湥楣獥映牯戠瑯⁨慢正湥⁤湡⁤牦湯整摮ഺ †⌠⌣‣慂正湥൤ †††挠⁤慢正湥൤ †††渠浰椠獮慴汬਍††⌣⌣䘠潲瑮湥൤ †††挠⁤牦湯整摮਍††††灮⁭湩瑳污൬ഊ⌊⌣删湵楮杮琠敨䄠灰楬慣楴湯਍਍⸱匠慴瑲琠敨戠捡敫摮猠牥敶⁲楦獲㩴⠠瑩洠獥敳⁳灵琠敨漠桴牥眠祡搠敵琠⁯潭杮摯⁢潣湮捥楴湯椠獳敵⤡਍††摣戠捡敫摮਍††灮⁭瑳牡൴㈊‮瑓牡⁴桴⁥牦湯整摮删慥瑣愠灰ഺ †挠⁤⸮是潲瑮湥൤ †渠浰猠慴瑲਍⸳嘠獩瑩栠瑴㩰⼯潬慣桬獯㩴〳〰椠⁮潹牵戠潲獷牥琠⁯楶睥琠敨愠灰楬慣楴湯മഊ⌊‣鿰隤䘠瑵牵⁥浉牰癯浥湥獴਍‭敔瑸琭ⵯ灓敥档›慈敶琠敨䄠⁉灳慥⁫敲灳湯敳⁳污畯⹤਍‭硅慰摮摥䬠㩂䤠据畬敤戠潬獧‬慰数獲‬牯漠桴牥挠湯整瑮猠畯捲獥മⴊ䄠慤瑰癩⁥敌牡楮杮›敌⁴桴⁥䥁氠慥湲映潲⁭獵牥映敥扤捡⹫਍‭䥕唯⁘睔慥獫›畃瑳浯琠敨業杮‬牴湡捳楲瑰搠睯汮慯獤‬敦摥慢正戠瑵潴獮മഊ⌊⌣⌣吠慨歮⁳潦⁲硥汰牯湩⁧祭瀠牯晴汯潩愠摮䄠⁉潃灭湡潩Ⅾ䘠敥⁬牦敥琠⁯敲捡⁨畯⁴楷桴映敥扤捡⁫牯焠敵瑳潩獮‮鿰肚鳢⎨ 匀愀挀栀椀渀ⴀ倀漀爀琀昀漀氀椀漀ⴀ䴀攀爀渀ഀ਀⌀ 匀愀挀栀椀渀ⴀ倀漀爀琀昀漀氀椀漀ⴀ䴀攀爀渀ഀ਀⌀ 匀愀挀栀椀渀ⴀ倀漀爀琀昀漀氀椀漀ⴀ䴀攀爀渀ഀ਀⌀ 匀愀挀栀椀渀ⴀ倀漀爀琀昀漀氀椀漀ⴀ䴀攀爀渀ഀ਀
+# Sachin's Portfolio Website + AI Companion
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-Fastify-brightgreen?logo=node.js&logoColor=white" alt="Node.js/Fastify" />
+  <img src="https://img.shields.io/badge/React-Hooks%20%26%20Framer%20Motion-61DAFB?logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/MongoDB-Atlas-success?logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+  <img src="https://img.shields.io/badge/OpenAI-GPT--4-blueviolet?logo=openai&logoColor=white" alt="OpenAI GPT-4" />
+</p>
+
+## ?? About the Project
+
+This repository contains the source code for my personal portfolio website, built with the **MERN stack**, now enhanced with a custom **AI Companion** chatbot. The site showcases my projects, experiences, involvements, and honors in a dynamic and interactive way. With the new AI feature, visitors can not only read about my work but also **ask questions and get answers** in real-time. The goal was to push the boundaries of a traditional portfolio by integrating conversational AI, making the user experience engaging and informative.
+
+Originally, the portfolio was a classic MERN application: MongoDB for data, Express/Node.js for the backend API, and React for the frontend UI. In this extended version, the backend architecture has been upgraded and expanded to support AI capabilities (using Fastify for performance, additional routes, and an AI service layer), and the frontend includes a chatbot interface complete with voice input and interactive animations. The project reflects my passion for full-stack development and artificial intelligence, demonstrating how the two can be combined to create something truly unique.
+
+## ?? AI Integration
+
+The **AI Companion** is a conversational agent that lives on the portfolio site, capable of answering questions about my background as if you?re chatting with me. Here?s how it works under the hood:
+
+- **Knowledge Base Aggregation:** On the backend, data from multiple sources (my portfolio content in MongoDB, my resume, and my GitHub repositories) is aggregated and kept up-to-date. This forms a rich knowledge base about my projects, work experience, education, skills, and more.
+- **Semantic Vector Search:** The text from these sources is pre-processed into semantic embeddings (using OpenAI?s embedding API). These embeddings are stored and indexed (leveraging MongoDB Atlas Search?s kNN capabilities). When a user asks a question, the system converts the query into an embedding and performs a **vector similarity search** to find relevant pieces of information across the knowledge base.
+- **GPT-4 Answer Generation:** Relevant context is then fed into an OpenAI GPT-4 model (via API) which generates a response in real-time. The AI has been prompt-engineered with a custom persona ? it "speaks" in first person as Sachin, with a friendly and knowledgeable tone. It uses the retrieved context to ground its answers, ensuring responses are factual and specific to my portfolio.
+- **Conversation Memory:** The AI Companion maintains context over multiple interactions. It uses a rolling memory of the conversation (summarizing past Q&A exchanges) so that follow-up questions are answered with awareness of what?s already been discussed. This makes the chat feel coherent and continuous.
+- **Voice and Interaction:** The frontend integrates Web Speech API for speech-to-text, allowing users to **talk** to the AI using their microphone. After the AI answers, the interface may also suggest a few follow-up questions to nudge the conversation, using another GPT-powered helper behind the scenes.
+
+## ? Features
+
+**Portfolio Website Features:**
+
+- **Comprehensive Sections:** Showcases Projects, Work Experiences, Involvements, Honors, Skills, and more in a structured format.
+- **Dynamic Content Management:** All portfolio data is stored in MongoDB and retrieved via RESTful APIs.
+- **Responsive UI:** Built with React to ensure a seamless user experience on both desktop and mobile.
+- **Smooth Animations:** Framer Motion and React Spring for polished transitions.
+
+**AI Companion Features:**
+
+- **Conversational Q&A:** Ask about my background, projects, or skills in natural language.
+- **Context-Aware Dialog:** Maintains conversation context across multiple turns.
+- **Voice Input Support:** Speak your questions using the microphone icon.
+- **Suggested Questions:** AI offers follow-up prompts to guide the chat.
+- **Real-time Feedback:** Shows status messages (?Gathering context??, ?Generating answer??) and a typewriter reveal effect.
+
+## ?? Tech Stack
+
+**Frontend:**  
+- React with Hooks & Framer Motion  
+- Web Speech API for voice input  
+- react-markdown & remark-gfm for rendering AI responses  
+
+**Backend:**  
+- Node.js & Fastify for high-performance APIs  
+- MongoDB Atlas (with Atlas Search for vector similarity)  
+- OpenAI GPT-4 & Embeddings API  
+- pdf-parse for resume extraction  
+- node-fetch for GitHub API integration  
+
+**Deployment:**  
+- Render.com for frontend & backend  
+- MongoDB Atlas for database  
+- Environment variables for configuration (`.env` in `/backend`)
+
+## ?? Installation and Setup
+1. Clone the repository:
+   git clone https://github.com/your-username/Sachin-Portfolio-MERN.git
+   cd Sachin-Portfolio-MERN
+2. Set up environment variables:
+    In the backend folder, create a .env file and add:
+        PORT=5000  
+        MONGO_URI="<your MongoDB connection string>"  
+        OPENAI_API_KEY="<your OpenAI API key>"  
+        GITHUB_TOKEN="<your GitHub PAT (optional)>"  
+3. Install dependencies for both backend and frontend:
+    #### Backend
+        cd backend
+        npm install
+    #### Frontend
+        cd frontend
+        npm install
+
+### Running the Application
+
+1. Start the backend server first: (it messes up the other way due to mongodb connection issue!)
+    cd backend
+    npm start
+2. Start the frontend React app:
+    cd ../frontend
+    npm start
+3. Visit http://localhost:3000 in your browser to view the application.
+
+## ?? Future Improvements
+- Text-to-Speech: Have the AI speak responses aloud.
+- Expanded KB: Include blogs, papers, or other content sources.
+- Adaptive Learning: Let the AI learn from user feedback.
+- UI/UX Tweaks: Custom theming, transcript downloads, feedback buttons.
+
+⌣⌣‣桔湡獫映牯攠灸潬楲杮洠⁹潰瑲潦楬⁯湡⁤䥁䌠浯慰楮湯‡敆汥映敲⁥潴爠慥档漠瑵眠瑩⁨敦摥慢正漠⁲畱獥楴湯⹳㼠㼿# Sachin-Portfolio-Mern਍ഀ
+# Sachin-Portfolio-Mern਍ഀ
+# Sachin-Portfolio-Mern਍ഀ
+# Sachin-Portfolio-Mern਍ഀ
+਍
