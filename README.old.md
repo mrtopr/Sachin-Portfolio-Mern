@@ -1,4 +1,4 @@
-# Sachin's Portfolio Website + AI Companion
+﻿# Sachin's Portfolio Website + AI Companion
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-Fastify-brightgreen?logo=node.js&logoColor=white" alt="Node.js/Fastify" />
@@ -7,23 +7,23 @@
   <img src="https://img.shields.io/badge/OpenAI-GPT--4-blueviolet?logo=openai&logoColor=white" alt="OpenAI GPT-4" />
 </p>
 
-## ?? About the Project
+## 🚀 About the Project
 
 This repository contains the source code for my personal portfolio website, built with the **MERN stack**, now enhanced with a custom **AI Companion** chatbot. The site showcases my projects, experiences, involvements, and honors in a dynamic and interactive way. With the new AI feature, visitors can not only read about my work but also **ask questions and get answers** in real-time. The goal was to push the boundaries of a traditional portfolio by integrating conversational AI, making the user experience engaging and informative.
 
 Originally, the portfolio was a classic MERN application: MongoDB for data, Express/Node.js for the backend API, and React for the frontend UI. In this extended version, the backend architecture has been upgraded and expanded to support AI capabilities (using Fastify for performance, additional routes, and an AI service layer), and the frontend includes a chatbot interface complete with voice input and interactive animations. The project reflects my passion for full-stack development and artificial intelligence, demonstrating how the two can be combined to create something truly unique.
 
-## ?? AI Integration
+## 🧠 AI Integration
 
-The **AI Companion** is a conversational agent that lives on the portfolio site, capable of answering questions about my background as if you?re chatting with me. Here?s how it works under the hood:
+The **AI Companion** is a conversational agent that lives on the portfolio site, capable of answering questions about my background as if you’re chatting with me. Here’s how it works under the hood:
 
 - **Knowledge Base Aggregation:** On the backend, data from multiple sources (my portfolio content in MongoDB, my resume, and my GitHub repositories) is aggregated and kept up-to-date. This forms a rich knowledge base about my projects, work experience, education, skills, and more.
-- **Semantic Vector Search:** The text from these sources is pre-processed into semantic embeddings (using OpenAI?s embedding API). These embeddings are stored and indexed (leveraging MongoDB Atlas Search?s kNN capabilities). When a user asks a question, the system converts the query into an embedding and performs a **vector similarity search** to find relevant pieces of information across the knowledge base.
-- **GPT-4 Answer Generation:** Relevant context is then fed into an OpenAI GPT-4 model (via API) which generates a response in real-time. The AI has been prompt-engineered with a custom persona ? it "speaks" in first person as Sachin, with a friendly and knowledgeable tone. It uses the retrieved context to ground its answers, ensuring responses are factual and specific to my portfolio.
-- **Conversation Memory:** The AI Companion maintains context over multiple interactions. It uses a rolling memory of the conversation (summarizing past Q&A exchanges) so that follow-up questions are answered with awareness of what?s already been discussed. This makes the chat feel coherent and continuous.
+- **Semantic Vector Search:** The text from these sources is pre-processed into semantic embeddings (using OpenAI’s embedding API). These embeddings are stored and indexed (leveraging MongoDB Atlas Search’s kNN capabilities). When a user asks a question, the system converts the query into an embedding and performs a **vector similarity search** to find relevant pieces of information across the knowledge base.
+- **GPT-4 Answer Generation:** Relevant context is then fed into an OpenAI GPT-4 model (via API) which generates a response in real-time. The AI has been prompt-engineered with a custom persona — it "speaks" in first person as Sachin, with a friendly and knowledgeable tone. It uses the retrieved context to ground its answers, ensuring responses are factual and specific to my portfolio.
+- **Conversation Memory:** The AI Companion maintains context over multiple interactions. It uses a rolling memory of the conversation (summarizing past Q&A exchanges) so that follow-up questions are answered with awareness of what’s already been discussed. This makes the chat feel coherent and continuous.
 - **Voice and Interaction:** The frontend integrates Web Speech API for speech-to-text, allowing users to **talk** to the AI using their microphone. After the AI answers, the interface may also suggest a few follow-up questions to nudge the conversation, using another GPT-powered helper behind the scenes.
 
-## ? Features
+## ✨ Features
 
 **Portfolio Website Features:**
 
@@ -38,9 +38,9 @@ The **AI Companion** is a conversational agent that lives on the portfolio site,
 - **Context-Aware Dialog:** Maintains conversation context across multiple turns.
 - **Voice Input Support:** Speak your questions using the microphone icon.
 - **Suggested Questions:** AI offers follow-up prompts to guide the chat.
-- **Real-time Feedback:** Shows status messages (?Gathering context??, ?Generating answer??) and a typewriter reveal effect.
+- **Real-time Feedback:** Shows status messages (“Gathering context…”, “Generating answer…”) and a typewriter reveal effect.
 
-## ?? Tech Stack
+## 🛠 Tech Stack
 
 **Frontend:**  
 - React with Hooks & Framer Motion  
@@ -59,7 +59,7 @@ The **AI Companion** is a conversational agent that lives on the portfolio site,
 - MongoDB Atlas for database  
 - Environment variables for configuration (`.env` in `/backend`)
 
-## ?? Installation and Setup
+## 📦 Installation and Setup
 1. Clone the repository:
    git clone https://github.com/your-username/Sachin-Portfolio-MERN.git
    cd Sachin-Portfolio-MERN
@@ -87,15 +87,14 @@ The **AI Companion** is a conversational agent that lives on the portfolio site,
     npm start
 3. Visit http://localhost:3000 in your browser to view the application.
 
-## ?? Future Improvements
+## 🤖 Future Improvements
 - Text-to-Speech: Have the AI speak responses aloud.
 - Expanded KB: Include blogs, papers, or other content sources.
 - Adaptive Learning: Let the AI learn from user feedback.
 - UI/UX Tweaks: Custom theming, transcript downloads, feedback buttons.
 
-##### Thanks for exploring my portfolio and AI Companion! Feel free to reach out with feedback or questions. ???
+##### Thanks for exploring my portfolio and AI Companion! Feel free to reach out with feedback or questions. 🚀✨# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
+# Sachin-Portfolio-Mern
 
-# Sachin-Portfolio-Mern
-# Sachin-Portfolio-Mern
-# Sachin-Portfolio-Mern
-# Sachin-Portfolio-Mern
